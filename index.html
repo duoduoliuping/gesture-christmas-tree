@@ -16,6 +16,14 @@
         -webkit-text-fill-color: transparent;
       }
       .font-christmas { font-family: 'Cinzel', serif; }
+      @keyframes blessFloat {
+        0%   { opacity: 0; transform: translate(-50%, -20%) scale(0.55); filter: blur(4px); }
+        18%  { opacity: 1; transform: translate(-50%, -60%) scale(1.04); filter: blur(0px); }
+        32%  { transform: translate(-50%, -70%) scale(1); }
+        78%  { opacity: 1; transform: translate(-50%, -112%) scale(1); }
+        100% { opacity: 0; transform: translate(-50%, -135%) scale(0.96); }
+      }
+      .bless-float { animation: blessFloat 4.2s ease-out 0.32s forwards; opacity: 0; }
     </style>
 
 
@@ -35,7 +43,7 @@
   }
 }
 </script>
-  <script type="module" crossorigin src="./assets/index-CPAmsmMH.js"></script>
+  <script type="module" crossorigin src="./assets/index-C2uMqV4y.js"></script>
 </head>
   <body>
     <div id="root"></div>
